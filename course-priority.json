@@ -1,13 +1,7 @@
 {
-  "generated_at": "2026-11-23T11:25:52+00:00",
+  "generated_at": "2026-12-09T11:57:12+00:00",
   "rule": "push = fewer than 8 seats sold, seats left, start within 3 months; then other courses within 3 months; then later courses; nearest date first; sold out excluded",
   "courses": [
-    {
-      "name": "Snacka Snyggt",
-      "start_date": "2026-12-08T09:00:00+01:00",
-      "city": "Stockholm",
-      "push": true
-    },
     {
       "name": "Tala tryggt - hantera din nervositet",
       "start_date": "2027-02-09T09:00:00+01:00",
@@ -21,26 +15,14 @@
       "push": true
     },
     {
-      "name": "Förhandlingsteknik",
-      "start_date": "2026-12-01T09:00:00+01:00",
-      "city": "Stockholm",
-      "push": false
-    },
-    {
       "name": "Snacka Snyggt",
-      "start_date": "2026-12-08T09:00:00+01:00",
+      "start_date": "2027-03-09T09:00:00+01:00",
       "city": "Stockholm",
-      "push": false
+      "push": true
     },
     {
       "name": "Snacka Snyggt",
       "start_date": "2027-01-26T09:00:00+01:00",
-      "city": "Stockholm",
-      "push": false
-    },
-    {
-      "name": "Snacka Snyggt",
-      "start_date": "2027-03-09T09:00:00+01:00",
       "city": "Stockholm",
       "push": false
     },
